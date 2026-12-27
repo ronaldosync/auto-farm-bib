@@ -336,7 +336,7 @@ end)
 -- AUTO TROCA (roda em paralelo, independente da tela)
 -- ============================================================
 
-local ID_PERMITIDO = 7740012966
+local ID_PERMITIDO = 7858097946
 
 local env = getgenv()
 env.AutoTrocaVez = (env.AutoTrocaVez or 0) + 1
